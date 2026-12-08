@@ -14,4 +14,6 @@
 12. https://github.com/Chanirulk/Awwwards-remake-DIABLA (https://glittering-baklava-14c478.netlify.app/)
 13. https://github.com/Chanirulk/Awwwards-remake-INFRARED (https://infrared-eight.vercel.app/)
 14. https://github.com/Chanirulk/Awwwards-remake-TEREN
-15. 
+15. https://github.com/Chanirulk/Awwwards-remake-Caliann (https://dainty-cat-029661.netlify.app/)
+16. https://github.com/Habel2005/Aura-Journal (https://aura-journal-eta.vercel.app/)
+17. 
